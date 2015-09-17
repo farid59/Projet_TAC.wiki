@@ -21,4 +21,4 @@ Une fois que Bower est installé sur votre système, vous pouvez télécharger l
 
     bower install
 
-Pour que le gestionnaire se charge de télécharger et installer les dépendances nécessaures.
+Pour que le gestionnaire se charge de télécharger et installer les dépendances nécessaires.
