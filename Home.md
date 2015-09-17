@@ -6,7 +6,9 @@ Ce projet est réalisé dans le cadre du Master 2 E-Services à l'Université de
 
 ### Prérequis
 Pour installer l'application, vous devez au préalable avoir installer le gestionnaire de dépendances Bower sur votre système.
+
 Pour plus d'informations sur Bower, vous pouvez regarder le [Tutoriel vidéo de grafikart.fr](http://www.grafikart.fr/tutoriels/javascript/bower-474)
+
 Sur les systèmes Linux, vous pouvez l'installer en tapant les commandes suivantes :
 
     sudo apt-get install nodejs nodejs-legacy
